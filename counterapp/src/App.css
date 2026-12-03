@@ -1,0 +1,128 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #f3e8ff);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Main Card */
+.counter-container {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(70, 40, 130, 0.12);
+  animation: slideUp 0.7s ease;
+}
+
+h1 {
+  color: #5b35b5;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #888;
+  margin-bottom: 30px;
+}
+
+/* Counter Display */
+.counter-display {
+  font-size: 65px;
+  font-weight: bold;
+  color: #6538ce;
+  background: #f4efff;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  transition: 0.3s;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 17px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 15px rgba(0,0,0,0.15);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.increment {
+  background: #22a06b;
+}
+
+.decrement {
+  background: #e74c3c;
+}
+
+.reset {
+  background: #6538ce;
+}
+
+h4 {
+  margin-top: 30px;
+  color: #6538ce;
+  font-size: 15px;
+}
+
+/* Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .counter-container {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .counter-display {
+    font-size: 50px;
+  }
+}
